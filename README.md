@@ -6,9 +6,24 @@
 
 Архитектура, разработка, деплой и поддержка — в одних руках, без передачи между специалистами
 
-[![Портфолио](https://img.shields.io/badge/mladoshin.ru-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mladoshin.ru/)
-[![Telegram](https://img.shields.io/badge/@mladoshin-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mladoshin)
-[![Email](https://img.shields.io/badge/mladoshin@mail.ru-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mladoshin@mail.ru)
+<a href="https://mladoshin.ru/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/mladoshin.ru-25282b?style=for-the-badge&logo=vercel&logoColor=white">
+    <img height="34" alt="Портфолио" src="https://img.shields.io/badge/mladoshin.ru-eef1f4?style=for-the-badge&logo=vercel&logoColor=25282b">
+  </picture>
+</a>
+<a href="https://t.me/mladoshin">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/@mladoshin-25282b?style=for-the-badge&logo=telegram&logoColor=26A5E4">
+    <img height="34" alt="Telegram" src="https://img.shields.io/badge/@mladoshin-eef1f4?style=for-the-badge&logo=telegram&logoColor=26A5E4">
+  </picture>
+</a>
+<a href="mailto:mladoshin@mail.ru">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/mladoshin@mail.ru-25282b?style=for-the-badge&logo=gmail&logoColor=D14836">
+    <img height="34" alt="Email" src="https://img.shields.io/badge/mladoshin@mail.ru-eef1f4?style=for-the-badge&logo=gmail&logoColor=D14836">
+  </picture>
+</a>
 
 </div>
 
@@ -26,13 +41,46 @@
 
 <div align="center">
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Next.js-25282b?style=for-the-badge&logo=next.js&logoColor=white">
+  <img height="34" alt="Next.js" src="https://img.shields.io/badge/Next.js-eef1f4?style=for-the-badge&logo=next.js&logoColor=25282b">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/React-25282b?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img height="34" alt="React" src="https://img.shields.io/badge/React-eef1f4?style=for-the-badge&logo=react&logoColor=61DAFB">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TypeScript-25282b?style=for-the-badge&logo=typescript&logoColor=3178C6">
+  <img height="34" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-eef1f4?style=for-the-badge&logo=typescript&logoColor=3178C6">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Node.js-25282b?style=for-the-badge&logo=node.js&logoColor=339933">
+  <img height="34" alt="Node.js" src="https://img.shields.io/badge/Node.js-eef1f4?style=for-the-badge&logo=node.js&logoColor=339933">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/NestJS-25282b?style=for-the-badge&logo=nestjs&logoColor=E0234E">
+  <img height="34" alt="NestJS" src="https://img.shields.io/badge/NestJS-eef1f4?style=for-the-badge&logo=nestjs&logoColor=E0234E">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Go-25282b?style=for-the-badge&logo=go&logoColor=00ADD8">
+  <img height="34" alt="Go" src="https://img.shields.io/badge/Go-eef1f4?style=for-the-badge&logo=go&logoColor=00ADD8">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-25282b?style=for-the-badge&logo=python&logoColor=3776AB">
+  <img height="34" alt="Python" src="https://img.shields.io/badge/Python-eef1f4?style=for-the-badge&logo=python&logoColor=3776AB">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%2B%2B-25282b?style=for-the-badge&logo=cplusplus&logoColor=00599C">
+  <img height="34" alt="C++" src="https://img.shields.io/badge/C%2B%2B-eef1f4?style=for-the-badge&logo=cplusplus&logoColor=00599C">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Laravel-25282b?style=for-the-badge&logo=laravel&logoColor=FF2D20">
+  <img height="34" alt="Laravel" src="https://img.shields.io/badge/Laravel-eef1f4?style=for-the-badge&logo=laravel&logoColor=FF2D20">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SCSS-25282b?style=for-the-badge&logo=sass&logoColor=CC6699">
+  <img height="34" alt="SCSS" src="https://img.shields.io/badge/SCSS-eef1f4?style=for-the-badge&logo=sass&logoColor=CC6699">
+</picture>
 
 </div>
 
@@ -40,8 +88,14 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mladoshin&show_icons=true&hide_title=true&theme=default&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mladoshin&layout=compact&hide_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mladoshin&show_icons=true&hide_title=true&hide_border=true&bg_color=1a1c1f&title_color=4d97e0&icon_color=4d97e0&text_color=b3b6ba">
+  <img height="165" alt="GitHub-статистика" src="https://github-readme-stats.vercel.app/api?username=mladoshin&show_icons=true&hide_title=true&hide_border=true&bg_color=fafafb&title_color=3f70cf&icon_color=3f70cf&text_color=616469">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mladoshin&layout=compact&hide_border=true&bg_color=1a1c1f&title_color=4d97e0&text_color=b3b6ba">
+  <img height="165" alt="Топ языков" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mladoshin&layout=compact&hide_border=true&bg_color=fafafb&title_color=3f70cf&text_color=616469">
+</picture>
 
 </div>
 
